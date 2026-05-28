@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anthropic Financial Services"
+  short_description: "Financial modeling and FSI workflow playbooks"
+  default_prompt: "Use $anthropic-financial-services to build a DCF, comps set, or other financial-services workflow with source-backed checkpoints."
